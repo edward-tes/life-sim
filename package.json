@@ -1,0 +1,27 @@
+{
+  "name": "jincheng-fusheng",
+  "private": true,
+  "version": "0.1.0-m1",
+  "type": "module",
+  "description": "《锦城浮生》M1 垂直切片 · 单机人生模拟",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sim:births": "tsx scripts/simulate-births.ts",
+    "validate:data": "tsx scripts/validate-data.ts"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/three": "^0.180.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^3.0.0"
+  }
+}

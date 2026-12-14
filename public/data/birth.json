@@ -1,0 +1,146 @@
+{
+  "classes": [
+    {
+      "id": "low",
+      "name": "低保家庭",
+      "weight": 25,
+      "initialCash": { "min": 0, "max": 800 },
+      "initialDebt": { "min": 0, "max": 3000 },
+      "education": "初中",
+      "initialSkill": 0,
+      "desc": "家里靠低保过日子，起步只有一身力气。"
+    },
+    {
+      "id": "working",
+      "name": "工薪家庭",
+      "weight": 40,
+      "initialCash": { "min": 800, "max": 3000 },
+      "initialDebt": { "min": 0, "max": 1000 },
+      "education": "高中",
+      "initialSkill": 5,
+      "desc": "父母在厂里上班，日子紧巴但稳当。"
+    },
+    {
+      "id": "middle",
+      "name": "中产家庭",
+      "weight": 25,
+      "initialCash": { "min": 3000, "max": 8000 },
+      "initialDebt": { "min": 0, "max": 500 },
+      "education": "专科",
+      "initialSkill": 10,
+      "desc": "家里有房有车，但也不算大富。"
+    },
+    {
+      "id": "wealthy",
+      "name": "富裕家庭",
+      "weight": 10,
+      "initialCash": { "min": 8000, "max": 20000 },
+      "initialDebt": { "min": 0, "max": 0 },
+      "education": "本科",
+      "initialSkill": 15,
+      "desc": "家里做生意，起点比别人高一大截。"
+    }
+  ],
+  "districts": [
+    {
+      "id": "old_alley",
+      "name": "老城巷",
+      "rentMult": 0.8,
+      "commuteCost": 6,
+      "eventChanceMult": 1.1,
+      "moodBonus": 3,
+      "desc": "青石板路、盖碗茶、晾衣杆，烟火气最重。"
+    },
+    {
+      "id": "urban_village",
+      "name": "城中村",
+      "rentMult": 0.6,
+      "commuteCost": 8,
+      "eventChanceMult": 1.0,
+      "moodBonus": 0,
+      "desc": "握手楼挤挤挨挨，租金便宜，什么人都有。"
+    },
+    {
+      "id": "new_cbd",
+      "name": "新区CBD",
+      "rentMult": 1.5,
+      "commuteCost": 15,
+      "eventChanceMult": 0.9,
+      "moodBonus": -2,
+      "desc": "玻璃幕墙与加班灯，机会多，喘气少。"
+    },
+    {
+      "id": "old_community",
+      "name": "老小区",
+      "rentMult": 1.0,
+      "commuteCost": 10,
+      "eventChanceMult": 1.0,
+      "moodBonus": 2,
+      "desc": "单位分的老房子，邻里熟络。"
+    }
+  ],
+  "talents": [
+    {
+      "id": "memory",
+      "name": "记忆力",
+      "skillGainMult": 1.2,
+      "desc": "学东西快人一步（技能成长 +20%）。"
+    },
+    {
+      "id": "social",
+      "name": "社交",
+      "moodGainMult": 1.25,
+      "desc": "人缘好，社交更开心（心情收益 +25%）。"
+    },
+    {
+      "id": "stamina",
+      "name": "体力",
+      "staminaCostMult": 0.85,
+      "desc": "扛得住累（体力消耗 -15%）。"
+    },
+    {
+      "id": "art",
+      "name": "艺术",
+      "skillGainMult": 1.1,
+      "moodGainMult": 1.1,
+      "desc": "有点文艺，学得进去也活得开心。"
+    },
+    {
+      "id": "business",
+      "name": "商业直觉",
+      "incomeMult": 1.1,
+      "desc": "对钱敏感（打工收入 +10%）。"
+    }
+  ],
+  "families": [
+    {
+      "id": "harmony",
+      "name": "家庭和睦",
+      "dailyCost": 0,
+      "moodModifier": 6,
+      "desc": "父母恩爱，后方安稳。"
+    },
+    {
+      "id": "debt",
+      "name": "家里负债",
+      "dailyCost": 8,
+      "moodModifier": -4,
+      "extraDebt": { "min": 2000, "max": 5000 },
+      "desc": "家里欠着钱，你也要搭把手。"
+    },
+    {
+      "id": "single",
+      "name": "单亲家庭",
+      "dailyCost": 3,
+      "moodModifier": -2,
+      "desc": "一个人拉扯大，早早懂事。"
+    },
+    {
+      "id": "parents_healthy",
+      "name": "父母健康",
+      "dailyCost": 0,
+      "moodModifier": 3,
+      "desc": "父母身体硬朗，不用操心。"
+    }
+  ]
+}

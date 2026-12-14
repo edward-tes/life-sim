@@ -1,0 +1,80 @@
+{
+  "chancePerDay": 0.35,
+  "events": [
+    {
+      "id": "evt_phone_broken",
+      "category": "破财",
+      "title": "手机摔了",
+      "text": "跑腿路上手机从车把上飞出去，屏幕碎成蛛网，只能先拿去修。",
+      "weight": 18,
+      "minDay": 3,
+      "effects": { "money": -350, "mood": -6 }
+    },
+    {
+      "id": "evt_overtime_gig",
+      "category": "机会",
+      "title": "临时大单",
+      "text": "老主顾临时加钱找人帮忙，你咬咬牙接了下来。",
+      "weight": 16,
+      "minDay": 5,
+      "effects": { "money": 260, "stamina": -12 }
+    },
+    {
+      "id": "evt_fever",
+      "category": "健康",
+      "title": "感冒发烧",
+      "text": "淋了场雨，晚上就烧起来了。买药、请假，一天都不顺。",
+      "weight": 14,
+      "minDay": 2,
+      "effects": { "money": -120, "stamina": -25, "mood": -5 }
+    },
+    {
+      "id": "evt_laoxiang_treat",
+      "category": "人际",
+      "title": "老乡请客",
+      "text": "老乡在巷口开了家小馆子，非要拉你坐下喝两杯。",
+      "weight": 16,
+      "minDay": 3,
+      "effects": { "money": -60, "mood": 16 }
+    },
+    {
+      "id": "evt_lucky_leaf",
+      "category": "小确幸",
+      "title": "银杏叶落了一地",
+      "text": "下班路上捡到几片完整的银杏叶，顺手买了碗冰粉，心情莫名好了起来。",
+      "weight": 20,
+      "minDay": 1,
+      "effects": { "money": 15, "mood": 10 }
+    },
+    {
+      "id": "evt_rider_rain_bonus",
+      "category": "机会",
+      "title": "雨天冲单奖",
+      "text": "暴雨天没人愿意跑，平台临时加价，你披上雨衣冲了一晚上。",
+      "weight": 10,
+      "minDay": 5,
+      "careerId": "delivery_rider",
+      "effects": { "money": 120, "stamina": -8 }
+    },
+    {
+      "id": "evt_server_big_tip",
+      "category": "小确幸",
+      "title": "客人给的小费",
+      "text": "一桌客人吃得高兴，临走悄悄在茶杯下面压了张钞票。",
+      "weight": 10,
+      "minDay": 3,
+      "careerId": "restaurant_server",
+      "effects": { "money": 90, "mood": 6 }
+    },
+    {
+      "id": "evt_programmer_bug_bounty",
+      "category": "机会",
+      "title": "线上 bug 悬赏",
+      "text": "半夜被叫起来修线上故障，修完拿到一笔紧急奖金，代价是头昏脑涨。",
+      "weight": 10,
+      "minDay": 4,
+      "careerId": "programmer",
+      "effects": { "money": 400, "stamina": -15, "mood": -4 }
+    }
+  ]
+}

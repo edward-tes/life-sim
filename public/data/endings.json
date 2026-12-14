@@ -1,0 +1,16 @@
+{
+  "endings": [
+    {
+      "id": "ending_homeowner",
+      "name": "锦城安家",
+      "description": "从一张出生彩票开始，你在锦城摸爬滚打，终于有了属于自己的小窝。窗外是巷子里飘来的火锅味，你知道，日子会慢慢好起来。",
+      "condition": { "ownsSmallApartment": true, "minDaysSincePurchase": 1 },
+      "ratings": [
+        { "grade": "S", "minScore": 17000 },
+        { "grade": "A", "minScore": 14500 },
+        { "grade": "B", "minScore": 11500 },
+        { "grade": "C", "minScore": -999999 }
+      ]
+    }
+  ]
+}

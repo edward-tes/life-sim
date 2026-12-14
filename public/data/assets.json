@@ -1,0 +1,48 @@
+{
+  "livingCosts": {
+    "foodPerDay": 40,
+    "negativeBalanceDailyRate": 0.005,
+    "socialCost": 50,
+    "studyCost": 20,
+    "restStaminaGain": 30,
+    "restMoodGain": 10,
+    "socialMoodGain": 16,
+    "studySkillGain": 4,
+    "studyStaminaCost": 12,
+    "socialStaminaCost": 8
+  },
+  "education": {
+    "levels": ["初中", "高中", "专科", "本科"],
+    "upgrades": [
+      { "from": "初中", "to": "高中", "cost": 600 },
+      { "from": "高中", "to": "专科", "cost": 1800 },
+      { "from": "专科", "to": "本科", "cost": 3600 }
+    ]
+  },
+  "housings": [
+    {
+      "id": "shared",
+      "name": "合租",
+      "rentPerDay": 60,
+      "desc": "和陌生人合租一套老房子，便宜但没有自己的空间。"
+    },
+    {
+      "id": "whole",
+      "name": "整租",
+      "rentPerDay": 120,
+      "deposit": 200,
+      "moodBonus": 5,
+      "desc": "自己租一整套，清净些，但房租翻倍。"
+    },
+    {
+      "id": "small_apartment",
+      "name": "小户型",
+      "rentPerDay": 0,
+      "price": 8000,
+      "passiveIncomePerDay": 25,
+      "propertyValue": 8000,
+      "moodBonus": 10,
+      "desc": "老城巷的一套小房子。房租归零，还能收点租金。"
+    }
+  ]
+}

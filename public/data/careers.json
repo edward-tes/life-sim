@@ -1,0 +1,79 @@
+{
+  "careers": [
+    {
+      "id": "delivery_rider",
+      "name": "外卖骑手",
+      "desc": "风里雨里，跑一单算一单。门槛低，肯出力就有钱。",
+      "hourlyWage": 30,
+      "workHours": 8,
+      "requirements": { "skill": 0, "education": "初中" },
+      "staminaCost": 30,
+      "moodCost": 6,
+      "skillGain": 2,
+      "levels": [
+        { "title": "骑手", "wageMult": 1, "requirements": {} },
+        {
+          "title": "金牌骑手",
+          "wageMult": 1.25,
+          "requirements": { "skill": 30, "daysInCareer": 6 }
+        },
+        {
+          "title": "站点队长",
+          "wageMult": 1.6,
+          "requirements": { "skill": 60, "daysInCareer": 15 }
+        }
+      ],
+      "exclusiveEvents": ["evt_rider_rain_bonus"]
+    },
+    {
+      "id": "restaurant_server",
+      "name": "餐馆服务员",
+      "desc": "端茶倒水、迎来送往，练的是眼力和嘴皮子。",
+      "hourlyWage": 28,
+      "workHours": 8,
+      "requirements": { "skill": 5, "education": "高中" },
+      "staminaCost": 26,
+      "moodCost": 8,
+      "skillGain": 3,
+      "levels": [
+        { "title": "服务员", "wageMult": 1, "requirements": {} },
+        {
+          "title": "领班",
+          "wageMult": 1.2,
+          "requirements": { "skill": 25, "daysInCareer": 5 }
+        },
+        {
+          "title": "店长",
+          "wageMult": 1.55,
+          "requirements": { "skill": 55, "daysInCareer": 14 }
+        }
+      ],
+      "exclusiveEvents": ["evt_server_big_tip"]
+    },
+    {
+      "id": "programmer",
+      "name": "程序员",
+      "desc": "敲代码换工资，费脑子但不怎么费腿。",
+      "hourlyWage": 65,
+      "workHours": 8,
+      "requirements": { "skill": 25, "education": "本科" },
+      "staminaCost": 22,
+      "moodCost": 10,
+      "skillGain": 5,
+      "levels": [
+        { "title": "初级工程师", "wageMult": 1, "requirements": {} },
+        {
+          "title": "中级工程师",
+          "wageMult": 1.3,
+          "requirements": { "skill": 50, "daysInCareer": 6 }
+        },
+        {
+          "title": "高级工程师",
+          "wageMult": 1.75,
+          "requirements": { "skill": 85, "daysInCareer": 15 }
+        }
+      ],
+      "exclusiveEvents": ["evt_programmer_bug_bounty"]
+    }
+  ]
+}
